@@ -1,0 +1,1 @@
+let ESSENTIA_IACULIS = "kubejs:essentia_iaculis";

@@ -1,0 +1,16 @@
+{
+	id: "2A582574F41452AD"
+	order_index: 1
+	title: "Cool Items"
+	loot_size: 1
+	rewards: [
+		{
+			item: {
+				id: "biomancy:essence"
+				Count: 1b
+				tag: { }
+			}
+		}
+		{ item: "ftbquests:loot_crate_opener" }
+	]
+}

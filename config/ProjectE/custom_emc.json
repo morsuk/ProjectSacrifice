@@ -1,0 +1,424 @@
+{
+  "entries": [
+    {
+      "item": "minecraft:furnace",
+      "emc": 552
+    },
+    {
+      "item": "create:andesite_alloy",
+      "emc": 16
+    },
+    {
+      "item": "create:andesite_casing",
+      "emc": 48
+    },
+    {
+      "item": "create:brass_ingot",
+      "emc": 56
+    },
+    {
+      "item": "create:copper_casing",
+      "emc": 150
+    },
+    {
+      "item": "thermal:blitz_powder",
+      "emc": 1122
+    },
+    {
+      "item": "thermal:lightning_charge",
+      "emc": 1122
+    },
+    {
+      "item": "bloodmagic:daggerofsacrifice",
+      "emc": 16398
+    },
+    {
+      "item": "bloodmagic:soulsnare",
+      "emc": 12
+    },
+    {
+      "item": "bloodmagic:soulforge",
+      "emc": 2820
+    },
+    {
+      "item": "bloodmagic:soulsword{Damage:0}",
+      "emc": 1000
+    },
+    {
+      "item": "bloodmagic:alchemytable",
+      "emc": 4370
+    },
+    {
+      "item": "bloodmagic:ritualstone",
+      "emc": 500
+    },
+    {
+      "item": "create:brass_hand",
+      "emc": 240
+    },
+    {
+      "item": "thermal:upgrade_augment_1",
+      "emc": 8256
+    },
+    {
+      "item": "thermal:upgrade_augment_2",
+      "emc": 8256
+    },
+    {
+      "item": "thermal:upgrade_augment_3",
+      "emc": 8256
+    },
+    {
+      "item": "thermal:invar_ingot",
+      "emc": 512
+    },
+    {
+      "item": "tconstruct:amethyst_bronze_ingot",
+      "emc": 160
+    },
+    {
+      "item": "thermal:steel_ingot",
+      "emc": 384
+    },
+    {
+      "item": "thermal:constantan_ingot",
+      "emc": 1792
+    },
+    {
+      "item": "thermal:electrum_ingot",
+      "emc": 544
+    },
+    {
+      "item": "thermal:ruby_dust",
+      "emc": 320
+    },
+    {
+      "item": "thermal:rose_gold_ingot",
+      "emc": 864
+    },
+    {
+      "item": "thermal:lumium_ingot",
+      "emc": 992
+    },
+    {
+      "item": "thermal:signalum_ingot",
+      "emc": 1856
+    },
+    {
+      "item": "thermal:enderium_ingot",
+      "emc": 8923
+    },
+    {
+      "item": "refinedstorage:quartz_enriched_iron",
+      "emc": 256
+    },
+    {
+      "item": "projecte:condenser_mk1",
+      "emc": 10256
+    },
+    {
+      "item": "projecte:condenser_mk2",
+      "emc": 13512
+    },
+    {
+      "item": "projecte:philosophers_stone",
+      "emc": 2048
+    },
+    {
+      "item": "projecte:transmutation_table",
+      "emc": 15024
+    },
+    {
+      "item": "powah:steel_energized",
+      "emc": 2304
+    },
+    {
+      "item": "powah:crystal_blazing",
+      "emc": 1536
+    },
+    {
+      "item": "powah:crystal_niotic",
+      "emc": 8192
+    },
+    {
+      "item": "powah:crystal_spirited",
+      "emc": 16384
+    },
+    {
+      "item": "powah:crystal_nitro",
+      "emc": 9640
+    },
+    {
+      "item": "projecte:watch_of_flowing_time",
+      "emc": 135927492
+    },
+    {
+      "item": "ftbic:industrial_grade_metal",
+      "emc": 0
+    },
+    {
+      "item": "draconicevolution:draconium_ingot",
+      "emc": 536274
+    },
+    {
+      "item": "minecraft:bedrock",
+      "emc": 9223372036854775807
+    },
+    {
+      "item": "draconicevolution:awakened_draconium_ingot",
+      "emc": 1162830
+    },
+    {
+      "item": "draconicevolution:chaos_shard",
+      "emc": 2147483647
+    },
+    {
+      "item": "draconicevolution:awakened_core",
+      "emc": 53953272
+    },
+    {
+      "item": "draconicevolution:chaotic_core",
+      "emc": 1593923756
+    },
+    {
+      "item": "kubejs:essentia_iaculis{Damage:0}",
+      "emc": 1
+    },
+    {
+      "item": "gobber2:gobber2_globette",
+      "emc": 1029
+    },
+    {
+      "item": "gobber2:gobber2_globette_nether",
+      "emc": 5294
+    },
+    {
+      "item": "gobber2:gobber2_globette_end",
+      "emc": 8712
+    },
+    {
+      "item": "create:golden_sheet",
+      "emc": 2048
+    },
+    {
+      "item": "create:copper_sheet",
+      "emc": 128
+    },
+    {
+      "item": "create:blaze_burner",
+      "emc": 16742
+    },
+    {
+      "item": "allthemodium:allthemodium_ingot",
+      "emc": 18423
+    },
+    {
+      "item": "allthemodium:vibranium_ingot",
+      "emc": 35123
+    },
+    {
+      "item": "allthemodium:unobtainium_ingot",
+      "emc": 78212
+    },
+    {
+      "item": "create:iron_sheet",
+      "emc": 256
+    },
+    {
+      "item": "create:polished_rose_quartz",
+      "emc": 768
+    },
+    {
+      "item": "create:brass_sheet",
+      "emc": 56
+    },
+    {
+      "item": "create:zinc_ingot",
+      "emc": 256
+    },
+    {
+      "item": "create:rotation_speed_controller",
+      "emc": 13548
+    },
+    {
+      "item": "kubejs:essentia_iaculis{Damage:25}",
+      "emc": 1
+    },
+    {
+      "item": "avaritia:neutron_pile",
+      "emc": 692137420
+    },
+    {
+      "item": "allthemodium:allthemodium_rod",
+      "emc": 20572
+    },
+    {
+      "item": "allthemodium:vibranium_rod",
+      "emc": 37648
+    },
+    {
+      "item": "allthemodium:unobtainium_rod",
+      "emc": 81724
+    },
+    {
+      "item": "powah:uraninite",
+      "emc": 4096
+    },
+    {
+      "item": "mysticalagriculture:soulstone_cobble",
+      "emc": 8
+    },
+    {
+      "item": "tconstruct:smeltery_controller{texture:\"tconstruct:seared_bricks\"}",
+      "emc": 552
+    },
+    {
+      "item": "mob_grinding_utils:fan_upgrade_width",
+      "emc": 1602
+    },
+    {
+      "item": "mob_grinding_utils:dreadful_dirt",
+      "emc": 2137
+    },
+    {
+      "item": "minecraft:stone_slab",
+      "emc": 1
+    },
+    {
+      "item": "bloodmagic:masterritualstone",
+      "emc": 7231
+    },
+    {
+      "item": "minecraft:poppy",
+      "emc": 0
+    },
+    {
+      "item": "bloodmagic:simplekey",
+      "emc": 9231
+    },
+    {
+      "item": "thermal:signalum_plate",
+      "emc": 1856
+    },
+    {
+      "item": "createdeco:zinc_sheet",
+      "emc": 256
+    },
+    {
+      "item": "createaddition:gold_wire",
+      "emc": 1024
+    },
+    {
+      "item": "create:brass_casing",
+      "emc": 88
+    },
+    {
+      "item": "ae2:certus_quartz_crystal",
+      "emc": 4096
+    },
+    {
+      "item": "ae2:certus_quartz_dust",
+      "emc": 4096
+    },
+    {
+      "item": "fluxnetworks:flux_dust",
+      "emc": 10000
+    },
+    {
+      "item": "gobber2:gobber2_helmet_dragon{Damage:0}",
+      "emc": 2481411
+    },
+    {
+      "item": "gobber2:gobber2_chestplate_dragon{Damage:0}",
+      "emc": 3121389
+    },
+    {
+      "item": "gobber2:gobber2_leggings_dragon{Damage:0}",
+      "emc": 2908043
+    },
+    {
+      "item": "gobber2:gobber2_boots_dragon{Damage:0}",
+      "emc": 2268095
+    },
+    {
+      "item": "createaddition:tesla_coil",
+      "emc": 81632
+    },
+    {
+      "item": "ftbic:iridium_chunk",
+      "emc": 262144
+    },
+    {
+      "item": "bloodmagic:sanguinereverter{Damage:3}",
+      "emc": 127654
+    },
+    {
+      "item": "bloodmagic:sanguinereverter{Damage:0}",
+      "emc": 127654
+    },
+    {
+      "item": "thermal:tin_plate",
+      "emc": 128
+    },
+    {
+      "item": "minecraft:glass_pane",
+      "emc": 1
+    },
+    {
+      "item": "tconstruct:ingot_cast",
+      "emc": 69
+    },
+    {
+      "item": "projecte:gem_boots",
+      "emc": 1234567890
+    },
+    {
+      "item": "projecte:gem_leggings",
+      "emc": 1234567890
+    },
+    {
+      "item": "projecte:gem_chestplate",
+      "emc": 1234567890
+    },
+    {
+      "item": "projecte:gem_helmet",
+      "emc": 1234567890
+    },
+    {
+      "item": "minecraft:dragon_head",
+      "emc": 345234
+    },
+    {
+      "item": "avaritia:ultimate_stew",
+      "emc": 2781379
+    },
+    {
+      "item": "avaritia:cosmic_meatballs",
+      "emc": 1340134
+    },
+    {
+      "item": "projecte:rm_sword",
+      "emc": 78246234423
+    },
+    {
+      "item": "projecte:rm_pick",
+      "emc": 74236134352
+    },
+    {
+      "item": "kubejs:greenscreen",
+      "emc": 164
+    },
+    {
+      "item": "fluxnetworks:flux_core",
+      "emc": 58124
+    },
+    {
+      "item": "minecraft:potato",
+      "emc": 0
+    },
+    {
+      "item": "ftbic:fluid_cell",
+      "emc": 0
+    }
+  ]
+}

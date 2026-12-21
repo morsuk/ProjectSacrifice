@@ -1,0 +1,18 @@
+{
+  "blacklisted_entities": [
+    "minecraft:sheep",
+    "minecraft:cow",
+    "minecraft:chicken",
+    "minecraft:pig",
+    "minecraft:bat",
+    "minecraft:polar_bear",
+    "minecraft:cat",
+    "minecraft:wolf",
+    "minecraft:dolhpin",
+    "minecraft:squid",
+    "minecraft:pufferfsh",
+    "minecraft:phantom",
+    "minecraft:turtle",
+    "minecraft:slime"
+  ]
+}

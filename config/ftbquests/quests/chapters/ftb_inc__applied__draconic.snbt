@@ -1,0 +1,840 @@
+{
+	id: "146C571F690694F1"
+	group: "39BA08BB95526265"
+	order_index: 3
+	filename: "ftb_inc__applied__draconic"
+	title: "ProjectE will help, right?"
+	icon: "ae2:singularity"
+	subtitle: ["PS: &4it won't"]
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			x: -3.25d
+			y: 0.75d
+			shape: "hexagon"
+			subtitle: "Finally some industrial machinery"
+			dependencies: ["5B40CE9BA77DA026"]
+			size: 1.5d
+			id: "473B0AA7AA36A3C2"
+			tasks: [{
+				id: "50894FAAF30400F2"
+				type: "item"
+				item: "ftbic:industrial_grade_metal"
+			}]
+		}
+		{
+			x: -6.249999999999993d
+			y: -10.386904761904752d
+			shape: "hexagon"
+			subtitle: "This looks better than the mekanism one"
+			dependencies: ["602AFE143D180674"]
+			size: 2.5d
+			id: "1EA3E7E3C4DBDDBE"
+			tasks: [{
+				id: "0ED0A275CFC7A785"
+				type: "item"
+				item: "ftbic:antimatter"
+			}]
+		}
+		{
+			x: -4.0d
+			y: -9.5d
+			subtitle: "∞ possibilities"
+			description: ["PUT SCRAP INSIDE TO SPEED IT UP"]
+			dependencies: [
+				"18BEC2C111D3F2D2"
+				"66B1A942752E6E11"
+				"0E1484C8D8AB43DD"
+			]
+			id: "602AFE143D180674"
+			tasks: [{
+				id: "6E59EBE7A0B4D044"
+				type: "item"
+				item: "ftbic:antimatter_constructor"
+			}]
+		}
+		{
+			x: -1.5d
+			y: -9.5d
+			subtitle: "I'll better automate them..."
+			dependencies: ["1782232CFADAA18D"]
+			id: "18BEC2C111D3F2D2"
+			tasks: [{
+				id: "3F71EB6A6E953F5D"
+				type: "item"
+				item: "ae2:singularity"
+			}]
+		}
+		{
+			x: 1.5d
+			y: -4.0d
+			subtitle: "What can I say... it inscribes, i guess"
+			dependencies: ["12EB879ACE8FE5D3"]
+			id: "3FD261409A401340"
+			tasks: [{
+				id: "3103A831B1E5B310"
+				type: "item"
+				item: "ae2:inscriber"
+			}]
+		}
+		{
+			x: 0.0d
+			y: -2.5d
+			subtitle: "That's logic"
+			dependencies: ["3FD261409A401340"]
+			id: "67F2398F839DE7D3"
+			tasks: [{
+				id: "58BB6C370944DB82"
+				type: "item"
+				item: "ae2:printed_logic_processor"
+			}]
+		}
+		{
+			x: -2.0d
+			y: -2.0d
+			subtitle: "This > My CPU"
+			dependencies: ["67F2398F839DE7D3"]
+			id: "4B01E4BAB95B7415"
+			tasks: [{
+				id: "455C093227619E12"
+				type: "item"
+				item: "ftbic:electronic_circuit"
+			}]
+		}
+		{
+			x: 2.5d
+			y: -4.5d
+			subtitle: "It does some advanced inscribing (perchance meth)"
+			dependencies: ["3FD261409A401340"]
+			id: "1855D01102219D14"
+			tasks: [{
+				id: "52B9F43B96F808B7"
+				type: "item"
+				item: "ae2things:advanced_inscriber"
+			}]
+		}
+		{
+			x: 2.5d
+			y: -1.0d
+			subtitle: "What a beautiful texture"
+			dependencies: ["3BCD015C55D2933A"]
+			id: "12EB879ACE8FE5D3"
+			tasks: [{
+				id: "76CECB8671866593"
+				type: "item"
+				item: "ae2:fluix_crystal"
+			}]
+		}
+		{
+			x: 0.0d
+			y: 0.0d
+			subtitle: "It's full of &e&kk&r&epower&e&kk"
+			dependencies: ["473B0AA7AA36A3C2"]
+			id: "3BCD015C55D2933A"
+			tasks: [{
+				id: "4701F0EE18F1AA6A"
+				type: "item"
+				item: "ae2:charged_certus_quartz_crystal"
+			}]
+		}
+		{
+			x: 0.0d
+			y: -7.5d
+			subtitle: "It condenses matter btw"
+			dependencies: [
+				"66B1A942752E6E11"
+				"6248EE85047B16BE"
+			]
+			id: "1782232CFADAA18D"
+			tasks: [{
+				id: "6DD78385CF6B5C02"
+				type: "item"
+				item: "ae2:condenser"
+			}]
+		}
+		{
+			x: -7.0d
+			y: -0.5d
+			subtitle: "When you need to process things again"
+			dependencies: ["3731BFE936401B38"]
+			id: "4193FF9BDE8088DB"
+			tasks: [{
+				id: "091E250BDC6A2CBE"
+				type: "item"
+				item: "ftbic:reprocessor"
+			}]
+		}
+		{
+			x: -12.5d
+			y: -2.5d
+			subtitle: "Why essences..."
+			dependencies: ["759C91E3A1B84999"]
+			id: "132FB70BF38E0006"
+			tasks: [{
+				id: "287C2ABB53461E5D"
+				type: "item"
+				item: "draconicevolution:draconium_ingot"
+			}]
+		}
+		{
+			x: -2.5d
+			y: -4.0d
+			subtitle: "Looks pretty advanced"
+			dependencies: [
+				"4B01E4BAB95B7415"
+				"62212855C2D99A7E"
+			]
+			id: "3F0B9FC67DB63BC8"
+			tasks: [{
+				id: "6FADA28968E3DB54"
+				type: "item"
+				item: "ftbic:advanced_circuit"
+			}]
+		}
+		{
+			title: "The end"
+			icon: "minecraft:dragon_egg"
+			x: -12.5d
+			y: -3.5d
+			subtitle: "Don't mess up while building it"
+			dependencies: ["132FB70BF38E0006"]
+			id: "321EEE811EA69B37"
+			tasks: [
+				{
+					id: "310470599C3B6419"
+					type: "item"
+					item: "minecraft:end_portal_frame"
+					count: 12L
+				}
+				{
+					id: "129E6BBA7A045DA9"
+					type: "dimension"
+					dimension: "minecraft:the_end"
+				}
+			]
+		}
+		{
+			x: -0.5d
+			y: -4.0d
+			subtitle: "What is that"
+			dependencies: ["3FD261409A401340"]
+			id: "62212855C2D99A7E"
+			tasks: [{
+				id: "3EEF86372ACFE772"
+				type: "item"
+				item: "ae2:printed_engineering_processor"
+			}]
+		}
+		{
+			x: 0.0d
+			y: -5.5d
+			subtitle: "It &omight&r calculate pi"
+			dependencies: ["3FD261409A401340"]
+			id: "74404C52664D908A"
+			tasks: [{
+				id: "7E803F8037974585"
+				type: "item"
+				item: "ae2:printed_calculation_processor"
+			}]
+		}
+		{
+			x: -2.0d
+			y: -6.0d
+			subtitle: "Don't look what it's used for inside the smeltery..."
+			description: ["You BETTER automate them, you will need loads of them in the future...."]
+			dependencies: [
+				"3F0B9FC67DB63BC8"
+				"74404C52664D908A"
+				"2AEBEF3D68046478"
+			]
+			id: "66B1A942752E6E11"
+			tasks: [{
+				id: "12874BD8A877B193"
+				type: "item"
+				item: "ftbic:iridium_circuit"
+			}]
+		}
+		{
+			x: 1.5d
+			y: -5.0d
+			subtitle: "Credit cards that make things faster"
+			dependencies: ["3FD261409A401340"]
+			id: "70DF5F2F616A6C76"
+			tasks: [{
+				id: "469A93F6F451017F"
+				type: "item"
+				item: "ae2:speed_card"
+			}]
+		}
+		{
+			x: -12.5d
+			y: -5.0d
+			subtitle: "You stole it, now he &dloves&r you!"
+			dependencies: ["321EEE811EA69B37"]
+			id: "3997CDDA1A587650"
+			tasks: [{
+				id: "2D275E2A8BCD7054"
+				type: "item"
+				item: "draconicevolution:dragon_heart"
+			}]
+		}
+		{
+			x: -4.5d
+			y: -6.5d
+			subtitle: "&e∞"
+			dependencies: [
+				"66B1A942752E6E11"
+				"0DE9E0D2E46889EE"
+			]
+			id: "39AA30A6287F62E6"
+			tasks: [{
+				id: "7731FBA96AE18F3A"
+				type: "item"
+				item: "pipez:infinity_upgrade"
+			}]
+		}
+		{
+			x: -12.5d
+			y: -6.0d
+			subtitle: "It finally woke up"
+			dependencies: ["3997CDDA1A587650"]
+			id: "2F92D04D24446168"
+			tasks: [{
+				id: "68CC6B6294912E26"
+				type: "item"
+				item: "draconicevolution:awakened_draconium_ingot"
+			}]
+		}
+		{
+			x: 5.0d
+			y: -3.5d
+			subtitle: "&4(&rstorage&4)&r&o&6³"
+			dependencies: ["12EB879ACE8FE5D3"]
+			id: "658DE3CE773C1FFC"
+			tasks: [{
+				id: "5B73279613F90E0E"
+				type: "item"
+				item: "ae2:spatial_cell_component_2"
+			}]
+		}
+		{
+			x: 4.5d
+			y: -6.5d
+			subtitle: "&4(&r&68&rstorage&4)&r&o&a³"
+			dependencies: ["658DE3CE773C1FFC"]
+			id: "5FF99C39401C4B99"
+			tasks: [{
+				id: "531DB8FBF8DA785A"
+				type: "item"
+				item: "ae2:spatial_cell_component_16"
+			}]
+		}
+		{
+			x: 2.5d
+			y: -8.0d
+			subtitle: "&4(&664&rstorage&4)&r&o&3²¹"
+			dependencies: ["5FF99C39401C4B99"]
+			id: "6248EE85047B16BE"
+			tasks: [{
+				id: "4CC8823C419ADB6A"
+				type: "item"
+				item: "ae2:spatial_cell_component_128"
+			}]
+		}
+		{
+			x: -4.0d
+			y: -4.0d
+			subtitle: "More pressure"
+			dependencies: ["4B01E4BAB95B7415"]
+			id: "2AEBEF3D68046478"
+			tasks: [{
+				id: "04A731948F821CCD"
+				type: "item"
+				item: "ftbic:compressor"
+			}]
+		}
+		{
+			x: -5.0d
+			y: -2.0d
+			subtitle: "This reminds me of that one mod..."
+			dependencies: [
+				"4B01E4BAB95B7415"
+				"473B0AA7AA36A3C2"
+			]
+			id: "3731BFE936401B38"
+			tasks: [{
+				id: "27F4CA588399B187"
+				type: "item"
+				item: "ftbic:macerator"
+			}]
+		}
+		{
+			x: -14.0d
+			y: -2.5d
+			subtitle: "For crafting wyvern tier"
+			dependencies: ["132FB70BF38E0006"]
+			id: "6B7BE7848573B8C5"
+			tasks: [{
+				id: "4EADDDBC802B8A98"
+				type: "item"
+				item: "draconicevolution:basic_crafting_injector"
+			}]
+		}
+		{
+			x: -13.5d
+			y: -1.5d
+			subtitle: "To craft funny items"
+			dependencies: ["132FB70BF38E0006"]
+			id: "5EC62797AC320719"
+			tasks: [{
+				id: "346EEEB95143CEE0"
+				type: "item"
+				item: "draconicevolution:crafting_core"
+			}]
+		}
+		{
+			x: -14.0d
+			y: -4.5d
+			subtitle: "Mostly used to go into draconic tier"
+			dependencies: ["6B7BE7848573B8C5"]
+			id: "4EE688283C494527"
+			tasks: [{
+				id: "7BBD7BC90453004A"
+				type: "item"
+				item: "draconicevolution:wyvern_crafting_injector"
+			}]
+		}
+		{
+			x: -14.0d
+			y: -6.0d
+			subtitle: "Now I can make good equipment "
+			dependencies: [
+				"4EE688283C494527"
+				"2F92D04D24446168"
+			]
+			id: "0A9CFC969A2FAE94"
+			tasks: [{
+				id: "499956E54CF2C1FC"
+				type: "item"
+				item: "draconicevolution:awakened_crafting_injector"
+			}]
+		}
+		{
+			x: -14.0d
+			y: -7.0d
+			subtitle: "Vibrates with pure endgame"
+			dependencies: [
+				"0A9CFC969A2FAE94"
+				"5EEF6D51D39F4050"
+			]
+			id: "3C007018DB5E29FA"
+			tasks: [{
+				id: "4184695EADB8F10F"
+				type: "item"
+				item: "draconicevolution:chaotic_crafting_injector"
+			}]
+		}
+		{
+			x: -6.0d
+			y: -4.5d
+			subtitle: "They make expensive bikes out of coal now"
+			dependencies: [
+				"2AEBEF3D68046478"
+				"3731BFE936401B38"
+			]
+			id: "0DE9E0D2E46889EE"
+			tasks: [{
+				id: "4359BEA1B1E8DEEE"
+				type: "item"
+				item: "ftbic:carbon_plate"
+			}]
+		}
+		{
+			x: -6.0d
+			y: -7.5d
+			subtitle: "Used to make advanced machinery"
+			dependencies: ["0DE9E0D2E46889EE"]
+			id: "0E1484C8D8AB43DD"
+			tasks: [{
+				id: "478CF2359D958DA1"
+				type: "item"
+				item: "ftbic:advanced_machine_block"
+			}]
+		}
+		{
+			title: "Big balls"
+			icon: "draconicevolution:energy_core"
+			x: -12.5d
+			y: -1.5d
+			subtitle: "Bigger = more storage"
+			dependencies: ["132FB70BF38E0006"]
+			id: "4E881C5220A63152"
+			tasks: [
+				{
+					id: "6B7EFE8F7AA81B29"
+					type: "item"
+					item: "draconicevolution:energy_core_stabilizer"
+					count: 4L
+				}
+				{
+					id: "5566C68389C0A61D"
+					type: "item"
+					item: "draconicevolution:energy_core"
+				}
+				{
+					id: "0E8F0301CED8544B"
+					type: "item"
+					item: "draconicevolution:energy_pylon"
+					count: 2L
+				}
+			]
+		}
+		{
+			title: "Chaos shard"
+			x: -12.5d
+			y: -7.0d
+			subtitle: "Don't want to fight him? Take this recipe..."
+			description: [
+				"If you don't want to fight chaos guardian, there is a &3\"skill issue\"&r way of getting chaos shards"
+				"&ev"
+				"Look at the recipe of &ntiny chaos shard"
+			]
+			dependencies: ["2F92D04D24446168"]
+			size: 1.2d
+			id: "5EEF6D51D39F4050"
+			tasks: [{
+				id: "78EF29F08B792C9F"
+				type: "item"
+				title: "Any #kubejs:chaosfrags"
+				icon: "draconicevolution:large_chaos_frag"
+				item: {
+					id: "itemfilters:tag"
+					Count: 1b
+					tag: {
+						value: "kubejs:chaosfrags"
+					}
+				}
+			}]
+		}
+		{
+			x: -10.0d
+			y: -2.5d
+			subtitle: "The core of all the cores"
+			dependencies: ["132FB70BF38E0006"]
+			id: "2DDD767FD9822039"
+			tasks: [{
+				id: "5F4BBC9F01E4A1B4"
+				type: "item"
+				item: "draconicevolution:draconium_core"
+			}]
+		}
+		{
+			x: -10.0d
+			y: -4.5d
+			subtitle: "Same thing but purple"
+			dependencies: ["2DDD767FD9822039"]
+			id: "0D27E60268D87C5D"
+			tasks: [{
+				id: "6E2D79F452CCF043"
+				type: "item"
+				item: "draconicevolution:wyvern_core"
+			}]
+		}
+		{
+			x: -10.0d
+			y: -6.0d
+			subtitle: "Same thing as the previous thing of the last thing but orange"
+			dependencies: [
+				"2F92D04D24446168"
+				"0D27E60268D87C5D"
+			]
+			id: "135FBD12DAABB2D1"
+			tasks: [{
+				id: "518ACA7836C02CCB"
+				type: "item"
+				item: "draconicevolution:awakened_core"
+			}]
+		}
+		{
+			x: -10.0d
+			y: -7.0d
+			subtitle: "Same thing as the previous thing of the last previous thing of the last thing but.... it's the last one!"
+			dependencies: [
+				"5EEF6D51D39F4050"
+				"135FBD12DAABB2D1"
+			]
+			id: "7B230B164599B475"
+			tasks: [{
+				id: "79494CD58AD7FCC2"
+				type: "item"
+				item: "draconicevolution:chaotic_core"
+			}]
+		}
+		{
+			x: -11.0d
+			y: -3.5d
+			dependencies: ["132FB70BF38E0006"]
+			id: "1818B32D09DF059C"
+			tasks: [{
+				id: "25F9326D33F49F79"
+				type: "item"
+				item: "draconicevolution:magnet"
+			}]
+		}
+		{
+			x: -11.0d
+			y: -5.0d
+			dependencies: [
+				"2F92D04D24446168"
+				"1818B32D09DF059C"
+			]
+			id: "4DBD2E674432C93F"
+			tasks: [{
+				id: "0427A3DB708C64D4"
+				type: "item"
+				item: "draconicevolution:advanced_magnet"
+			}]
+		}
+		{
+			x: -9.0d
+			y: -4.5d
+			subtitle: "Little energy storage"
+			dependencies: ["0D27E60268D87C5D"]
+			id: "0B4157D86B388477"
+			tasks: [{
+				id: "26A153232283C22A"
+				type: "item"
+				item: {
+					id: "draconicevolution:wyvern_capacitor"
+					Count: 1b
+					ForgeCaps: {
+						Parent: {
+							module_host: {
+								provider_id: [I;
+									-306469628
+									552158363
+									-1798399975
+									-933372220
+								]
+								modules: [ ]
+								properties: {
+									charge_main: {
+										hud: 1b
+									}
+									charge_curios: {
+										hud: 1b
+									}
+									charge_hot_bar: {
+										hud: 1b
+									}
+									charge_armor: {
+										hud: 1b
+									}
+									charge_held_item: {
+										hud: 1b
+									}
+								}
+							}
+							energy: {
+								energy: 0
+							}
+						}
+					}
+				}
+			}]
+		}
+		{
+			x: -9.0d
+			y: -6.0d
+			subtitle: "Lots of energy storage"
+			dependencies: [
+				"135FBD12DAABB2D1"
+				"0B4157D86B388477"
+			]
+			id: "37833187BF57F5EC"
+			tasks: [{
+				id: "2766217097381BA3"
+				type: "item"
+				item: {
+					id: "draconicevolution:draconic_capacitor"
+					Count: 1b
+					ForgeCaps: {
+						Parent: {
+							module_host: {
+								provider_id: [I;
+									620268128
+									1599817183
+									-1272603746
+									384564793
+								]
+								modules: [ ]
+								properties: {
+									charge_main: {
+										hud: 1b
+									}
+									charge_curios: {
+										hud: 1b
+									}
+									charge_hot_bar: {
+										hud: 1b
+									}
+									charge_armor: {
+										hud: 1b
+									}
+									charge_held_item: {
+										hud: 1b
+									}
+								}
+							}
+							energy: {
+								energy: 0
+							}
+						}
+					}
+				}
+			}]
+		}
+		{
+			x: -9.0d
+			y: -7.0d
+			subtitle: "&lThe&r energy storage"
+			dependencies: [
+				"7B230B164599B475"
+				"37833187BF57F5EC"
+			]
+			id: "73BDD8BC79E6F31D"
+			tasks: [{
+				id: "05E7F12E681F78B3"
+				type: "item"
+				item: {
+					id: "draconicevolution:chaotic_capacitor"
+					Count: 1b
+					ForgeCaps: {
+						Parent: {
+							module_host: {
+								provider_id: [I;
+									-562316484
+									-1899278672
+									-1679539199
+									1706389406
+								]
+								modules: [ ]
+								properties: {
+									charge_main: {
+										hud: 1b
+									}
+									charge_curios: {
+										hud: 1b
+									}
+									charge_hot_bar: {
+										hud: 1b
+									}
+									charge_armor: {
+										hud: 1b
+									}
+									charge_held_item: {
+										hud: 1b
+									}
+								}
+							}
+							energy: {
+								energy: 0
+							}
+						}
+					}
+				}
+			}]
+		}
+		{
+			x: -9.5d
+			y: -1.0d
+			subtitle: "Useless at the first glance"
+			dependencies: ["4193FF9BDE8088DB"]
+			id: "759C91E3A1B84999"
+			tasks: [{
+				id: "2FC7210275C29143"
+				type: "item"
+				item: "ftbic:scrap_box"
+			}]
+		}
+		{
+			x: -8.557823129251695d
+			y: -8.864795918367342d
+			shape: "pentagon"
+			subtitle: "Energy."
+			dependencies: [
+				"1EA3E7E3C4DBDDBE"
+				"73BDD8BC79E6F31D"
+			]
+			size: 1.5d
+			id: "11D3A6BA7D110DAF"
+			tasks: [{
+				id: "15FB65A94DAFDD68"
+				type: "item"
+				item: {
+					id: "draconicevolution:creative_capacitor"
+					Count: 1b
+					ForgeCaps: {
+						Parent: {
+							module_host: {
+								provider_id: [I;
+									647091473
+									1297173863
+									-1124748262
+									-105281332
+								]
+								modules: [ ]
+								properties: {
+									charge_main: {
+										hud: 1b
+									}
+									charge_curios: {
+										hud: 1b
+									}
+									charge_hot_bar: {
+										hud: 1b
+									}
+									charge_armor: {
+										hud: 1b
+									}
+									charge_held_item: {
+										hud: 1b
+									}
+								}
+							}
+							energy: {
+								energy: 0
+							}
+						}
+					}
+				}
+			}]
+		}
+		{
+			title: "&lThe true&r&d UNO reverse card"
+			x: -13.404761904761905d
+			y: -8.506547619047609d
+			subtitle: "&eNow it is perfect"
+			description: [
+				"This talisman works like the previous one but it's &o&l&dbetter&r, it grants same effect but permanent"
+				""
+				"Also when you right click it kills all withers"
+				""
+				"(but &3\"frickn laser beam\"&r still kills you)"
+			]
+			dependencies: [
+				"3C007018DB5E29FA"
+				"2FA45EEC9207A3C5"
+			]
+			size: 1.4d
+			id: "30F8479A2C021262"
+			tasks: [{
+				id: "5657AD58614946F9"
+				type: "item"
+				item: "kubejs:radianced_invincibility_talisman"
+			}]
+		}
+	]
+	quest_links: [ ]
+}
